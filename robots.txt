@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Disallow: /checkup/express
+Disallow: /checkup/completo
+Disallow: /checkup/premium
+Disallow: /checkup/resultado
+Disallow: /gracias
+Disallow: /para-despachos
+Disallow: /para-despachos/
+Disallow: /para-despachos/*
+
+Sitemap: https://pilarempresarial.mx/sitemap.xml

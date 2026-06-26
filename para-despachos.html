@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<!-- PILAR Empresarial v3.0 · Junio 2026 · pilarempresarial.mx -->
+
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Recibe Reuniones Calificadas con Empresas Pre-diagnosticadas | PILAR para Despachos</title>
+<meta name="description" content="PILAR diagnostica a la empresa antes de conectarla contigo. Recibe reuniones calificadas sin costo de adquisición por adelantado. Pagas solo por reunión atendida.">
+<link rel="canonical" href="https://pilarempresarial.mx/para-despachos">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D1120">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WNWC499F');</script>
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --navy:#1A2348;        /* dominante */
+  --ink:#0D1120;         /* secciones más oscuras */
+  --lima:#B3D800;        /* acento ácido — CTA / score */
+  --lima-deep:#8FAE00;
+  --paper:#F7F8FB;       /* fondo claro */
+  --white:#FFFFFF;
+  --slate:#5A627A;       /* texto cuerpo sobre claro */
+  --line:#E4E7F0;
+  --navy-12:rgba(26,35,72,.12);
+  --shadow:0 18px 50px -22px rgba(13,17,32,.45);
+  --shadow-sm:0 8px 24px -16px rgba(13,17,32,.4);
+  --r:18px; --r-sm:12px; --r-pill:999px;
+  --maxw:1120px;
+  --fs-display:clamp(2.1rem,1.2rem + 4.2vw,4.4rem);
+  --fs-h2:clamp(1.6rem,1.1rem + 2.2vw,2.7rem);
+  --fs-h3:clamp(1.15rem,1rem + .6vw,1.45rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Archivo',system-ui,-apple-system,sans-serif;
+  color:var(--navy);background:var(--paper);
+  line-height:1.6;font-size:1.0625rem;overflow-x:hidden;
+}
+h1,h2,h3,.display{font-family:'Bricolage Grotesque','Archivo',sans-serif;line-height:1.04;letter-spacing:-.02em;font-weight:700}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(18px,5vw,40px)}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lima-deep)}
+.eyebrow.on-dark{color:var(--lima)}
+.lima-text{color:var(--lima-deep)}
+.muted{color:var(--slate)}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-family:'Archivo';font-weight:700;font-size:1.02rem;
+  padding:.95rem 1.6rem;border-radius:var(--r-pill);border:2px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;line-height:1;text-align:center}
+.btn svg{width:1.05em;height:1.05em;flex:none}
+.btn-primary{background:var(--lima);color:var(--ink);box-shadow:0 10px 28px -10px rgba(179,216,0,.7)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(179,216,0,.85)}
+.btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{border-color:var(--lima);color:var(--lima);transform:translateY(-2px)}
+.btn-ghost-dark{background:transparent;color:var(--navy);border-color:var(--navy-12)}
+.btn-ghost-dark:hover{border-color:var(--navy);transform:translateY(-2px)}
+.btn-wa{background:#1FAE54;color:#fff}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(31,174,84,.7)}
+.btn-block{width:100%;justify-content:center}
+
+/* ============ REVEAL (CSS-only, animation-fill-mode:both) ============ */
+@media (prefers-reduced-motion:no-preference){
+  .rise{opacity:0;transform:translateY(22px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards;animation-fill-mode:both}
+  .rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}.rise.d4{animation-delay:.32s}.rise.d5{animation-delay:.40s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .arc-anim{animation:fillArc 1.6s ease .25s forwards;animation-fill-mode:both}
+  @keyframes fillArc{from{stroke-dashoffset:339}to{stroke-dashoffset:var(--arc-end)}}
+}
+
+/* ============ ANNOUNCE BAR ============ */
+.announce{background:var(--ink);color:#cfd6ea;font-size:.86rem;text-align:center;padding:.6rem 2.4rem .6rem 1rem;position:relative}
+.announce strong{color:var(--lima)}
+.announce button{position:absolute;right:.6rem;top:50%;transform:translateY(-50%);background:none;border:none;color:#8b93ad;font-size:1.1rem;cursor:pointer;line-height:1}
+
+/* ============ NAV ============ */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(26,35,72,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.brand .mark{width:30px;height:30px}
+.nav-cta{display:flex;align-items:center;gap:.7rem}
+.nav-cta .btn{padding:.6rem 1.1rem;font-size:.92rem}
+.nav-link{color:#cfd6ea;font-size:.92rem;font-weight:500}
+.nav-link:hover{color:#fff}
+
+/* ============ HERO ============ */
+.hero{background:
+   radial-gradient(900px 500px at 82% -10%,rgba(179,216,0,.16),transparent 60%),
+   linear-gradient(180deg,var(--navy),#141b3a);
+   color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(3rem,6vw,4.6rem);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero h1{font-size:var(--fs-display);margin:.9rem 0}
+.hero h1 .hl{color:var(--lima)}
+.hero-sub{font-size:clamp(1.05rem,1rem + .5vw,1.3rem);color:#d3d9ee;max-width:36ch;margin-bottom:1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.trust{display:flex;flex-wrap:wrap;gap:.5rem .65rem;font-size:.84rem;color:#aeb6d2}
+.trust span{display:inline-flex;align-items:center;gap:.35rem}
+.trust svg{width:14px;height:14px;color:var(--lima)}
+
+/* gauge card */
+.gauge-card{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));
+  border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:1.7rem 1.5rem 1.4rem;
+  box-shadow:var(--shadow);backdrop-filter:blur(8px)}
+.gauge-wrap{position:relative;width:230px;max-width:100%;margin:0 auto}
+.gauge-num{position:absolute;left:0;right:0;top:52%;text-align:center;font-family:'Bricolage Grotesque';font-weight:800;
+  font-size:3.1rem;color:#fff;line-height:1}
+.gauge-num small{display:block;font-family:'Archivo';font-weight:600;font-size:.72rem;letter-spacing:.12em;color:var(--lima);text-transform:uppercase;margin-top:.2rem}
+.gauge-card .cap{text-align:center;font-size:.82rem;color:#aeb6d2;margin-top:.9rem}
+.pillchips{display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.pillchip{font-size:.72rem;font-weight:600;padding:.32rem .6rem;border-radius:var(--r-pill);background:rgba(179,216,0,.14);color:var(--lima);border:1px solid rgba(179,216,0,.3)}
+
+/* ============ TLDR (AEO answer box) ============ */
+.tldr{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--lima);border-radius:var(--r-sm);
+  padding:1.2rem 1.3rem;margin-top:-2.2rem;position:relative;z-index:5;box-shadow:var(--shadow-sm)}
+.tldr .lbl{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lima-deep);margin-bottom:.35rem}
+.tldr p{font-size:1.02rem;color:var(--navy)}
+
+/* ============ SECTION SHELL ============ */
+section{padding:clamp(3rem,6.5vw,5rem) 0}
+.sec-head{max-width:62ch}
+.sec-head h2{font-size:var(--fs-h2);margin:.6rem 0 .7rem}
+.sec-head p{font-size:1.08rem;color:var(--slate)}
+.sec-dark{background:var(--ink);color:#fff}
+.sec-dark .sec-head p{color:#aeb6d2}
+.sec-navy{background:var(--navy);color:#fff}
+.sec-navy .sec-head p{color:#c3c9e2}
+
+/* ============ PAIN CARDS ============ */
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.pain{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:1.4rem}
+.pain .ic{width:46px;height:46px;border-radius:14px;background:rgba(179,216,0,.14);display:grid;place-items:center;margin-bottom:.9rem}
+.pain .ic svg{width:24px;height:24px;color:var(--lima)}
+.pain h3{font-size:1.12rem;margin-bottom:.4rem;color:#fff}
+.pain p{font-size:.96rem;color:#aeb6d2}
+.cost-row{display:flex;align-items:center;gap:1rem;margin-top:2rem;background:rgba(179,216,0,.1);border:1px dashed rgba(179,216,0,.4);border-radius:var(--r);padding:1.2rem 1.4rem}
+.cost-row .big{font-family:'Bricolage Grotesque';font-weight:800;font-size:2.6rem;color:var(--lima);line-height:1}
+.cost-row p{font-size:1rem;color:#d3d9ee}
+
+/* ============ STEPS ============ */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;counter-reset:step}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.5rem 1.3rem;position:relative}
+.step .n{font-family:'Bricolage Grotesque';font-weight:800;font-size:1rem;width:36px;height:36px;border-radius:10px;
+  background:var(--navy);color:var(--lima);display:grid;place-items:center;margin-bottom:.9rem}
+.step h3{font-size:1.08rem;margin-bottom:.35rem}
+.step p{font-size:.94rem;color:var(--slate)}
+.step .meta{font-size:.8rem;font-weight:700;color:var(--lima-deep);margin-top:.5rem}
+
+/* ============ OFFER / VALUE STACK ============ */
+.offer{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;margin-top:2.2rem}
+.stack{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;box-shadow:var(--shadow-sm)}
+.stack h3{font-size:1.2rem;margin-bottom:1rem}
+.stack ul{list-style:none;display:grid;gap:.7rem}
+.stack li{display:flex;gap:.7rem;font-size:1rem;align-items:flex-start}
+.stack li svg{width:22px;height:22px;color:var(--lima-deep);flex:none;margin-top:1px}
+.guarantee{background:linear-gradient(170deg,var(--navy),#202a55);color:#fff;border-radius:var(--r);padding:1.7rem;box-shadow:var(--shadow)}
+.guarantee .seal{width:54px;height:54px;border-radius:50%;background:rgba(179,216,0,.16);display:grid;place-items:center;margin-bottom:1rem}
+.guarantee .seal svg{width:28px;height:28px;color:var(--lima)}
+.guarantee h3{font-size:1.25rem;margin-bottom:.7rem}
+.guarantee ul{list-style:none;display:grid;gap:.6rem}
+.guarantee li{display:flex;gap:.6rem;font-size:.98rem;color:#dde2f3;align-items:flex-start}
+.guarantee li svg{width:20px;height:20px;color:var(--lima);flex:none;margin-top:2px}
+
+/* ============ VERIFY ============ */
+.verify-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.vstep{text-align:left;padding:1.3rem;border-radius:var(--r);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.vstep .n{font-family:'Bricolage Grotesque';font-weight:800;color:var(--lima);font-size:1.3rem;margin-bottom:.4rem}
+.vstep h3{font-size:1.02rem;color:#fff;margin-bottom:.3rem}
+.vstep p{font-size:.9rem;color:#aeb6d2}
+
+/* ============ SOCIAL PROOF (WhatsApp) ============ */
+.wa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2.2rem}
+.wa{background:#E7F4EA;border-radius:18px;padding:1rem 1rem 1.1rem;border:1px solid #cfe6d5;position:relative}
+.wa .top{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.wa .av{width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--lima);display:grid;place-items:center;font-weight:700;font-family:'Bricolage Grotesque';font-size:.95rem}
+.wa .nm{font-size:.9rem;font-weight:700;color:#0d3a1c}
+.wa .nm small{display:block;font-weight:500;color:#3c6b48;font-size:.76rem}
+.wa .bubble{background:#fff;border-radius:4px 14px 14px 14px;padding:.7rem .8rem;font-size:.92rem;color:#15321f;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.wa .time{font-size:.7rem;color:#5b8468;text-align:right;margin-top:.35rem}
+.wa .time .ck{color:#34b7f1;font-weight:700}
+.disclaimer{font-size:.78rem;color:var(--slate);text-align:center;margin-top:1.4rem;font-style:italic}
+
+/* ============ FAQ ============ */
+.faq{max-width:780px;margin:2.2rem auto 0}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:.7rem;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:1.05rem 1.2rem;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.05rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;color:var(--lima-deep);transition:transform .2s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 1.2rem 1.15rem;color:var(--slate);font-size:.98rem}
+
+/* ============ MICRO FORM ============ */
+.midform{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;max-width:620px;margin:2rem auto 0;box-shadow:var(--shadow-sm)}
+.midform h3{font-size:1.25rem;margin-bottom:.3rem;text-align:center}
+.midform p{text-align:center;color:var(--slate);font-size:.95rem;margin-bottom:1.1rem}
+.midform .fields{display:grid;gap:.7rem}
+.midform input,.midform select{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:var(--r-sm);font-family:'Archivo';font-size:1rem;color:var(--navy)}
+.midform input:focus,.midform select:focus{outline:none;border-color:var(--lima-deep)}
+.midform .note{font-size:.78rem;color:var(--slate);text-align:center;margin-top:.7rem}
+.midform .ok{display:none;text-align:center;padding:1rem;color:var(--lima-deep);font-weight:700}
+
+/* ============ FINAL CTA ============ */
+.final{background:radial-gradient(700px 400px at 50% 0%,rgba(179,216,0,.18),transparent 60%),var(--ink);color:#fff;text-align:center}
+.final h2{font-size:var(--fs-h2);max-width:20ch;margin:0 auto .8rem}
+.final p{color:#aeb6d2;max-width:48ch;margin:0 auto 1.6rem;font-size:1.08rem}
+.final .hero-cta{justify-content:center}
+
+/* ============ FOOTER ============ */
+footer{background:var(--ink);color:#8b93ad;padding:2.4rem 0;border-top:1px solid rgba(255,255,255,.07);font-size:.86rem}
+.foot-row{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+.foot-row a{color:#cfd6ea}.foot-row a:hover{color:var(--lima)}
+.foot-legal{font-size:.8rem;margin-top:1rem;color:#6b7290}
+
+/* ============ STICKY MOBILE CTA ============ */
+.sticky-cta{display:none}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr}
+  .gauge-card{order:-1;max-width:340px;margin-inline:auto}
+  .pain-grid,.steps,.verify-grid,.wa-grid{grid-template-columns:1fr}
+  .offer{grid-template-columns:1fr}
+  .nav-link{display:none}
+  .cost-row{flex-direction:column;text-align:center}
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:.6rem;padding:.7rem .9rem;
+    background:rgba(13,17,32,.96);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.1)}
+  .sticky-cta .btn{flex:1;padding:.85rem 1rem;font-size:.95rem}
+  body{padding-bottom:74px}
+}
+@media (max-width:980px) and (min-width:761px){
+  .pain-grid,.steps,.verify-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+.b2b-nav{background:rgba(13,17,32,.97);backdrop-filter:blur(10px)}
+.b2b-hero{background:radial-gradient(900px 500px at 80% -10%,rgba(179,216,0,.1),transparent 60%),linear-gradient(180deg,#0d1120,#141b3a);color:#fff;padding:clamp(3rem,6vw,5rem) 0}
+.pain-list{display:grid;gap:.7rem;margin-top:1.5rem}
+.pain-item{display:flex;gap:.8rem;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:1rem 1.2rem}
+.pain-item svg{width:20px;height:20px;color:#f97316;flex:none;margin-top:2px}
+.pain-item p{font-size:.96rem;color:#d3d9ee}
+.benefit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+.benefit-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:1.3rem}
+.benefit-card .bc-icon{font-size:1.5rem;margin-bottom:.6rem}
+.benefit-card h3{font-size:1.05rem;color:#fff;margin-bottom:.4rem}
+.benefit-card p{font-size:.9rem;color:#aeb6d2}
+.model-steps{display:grid;gap:.9rem;margin-top:1.8rem;max-width:620px}
+.ms-item{display:flex;gap:1rem;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.2rem}
+.ms-num{font-family:"Bricolage Grotesque";font-weight:800;font-size:1.1rem;width:38px;height:38px;border-radius:10px;background:var(--navy);color:var(--lima);display:grid;place-items:center;flex:none}
+.ms-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.ms-item p{font-size:.9rem;color:var(--slate)}
+.form-b2b{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem;max-width:620px;box-shadow:var(--shadow)}
+.form-b2b input,.form-b2b select,.form-b2b textarea{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;font-family:"Archivo";font-size:.98rem;color:var(--navy);margin-bottom:.7rem}
+.form-b2b input:focus,.form-b2b select:focus,.form-b2b textarea:focus{outline:none;border-color:var(--lima-deep)}
+@media(max-width:640px){.benefit-grid{grid-template-columns:1fr}}
+
+.foto-banda{margin:clamp(2rem,4vw,3rem) 0;border-radius:20px;overflow:hidden;position:relative;box-shadow:var(--shadow-sm)}
+.foto-banda img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cuánto cuesta entrar a la red de PILAR?","acceptedAnswer":{"@type":"Answer","text":"No hay costo de entrada ni suscripción inicial. El modelo es CPQM: pagas únicamente por cada reunión calificada y matcheada que atiendes."}},
+{"@type":"Question","name":"¿PILAR se queda con un porcentaje de mis honorarios?","acceptedAnswer":{"@type":"Answer","text":"No. El cliente contrata y paga sus honorarios directamente a tu despacho. PILAR nunca intermedia el dinero del cliente."}},
+{"@type":"Question","name":"¿Qué es una reunión calificada y matcheada?","acceptedAnswer":{"@type":"Answer","text":"Es una reunión con una empresa que ya completó su Check-Up, tiene un frente de riesgo identificado y encaja con tu especialidad, tamaño de cliente ideal y ciudad."}},
+{"@type":"Question","name":"¿Compito con otros despachos por el mismo caso?","acceptedAnswer":{"@type":"Answer","text":"No. La selección humana especializada asigna cada empresa al despacho correcto. Recibes los casos que encajan con tu perfil sin competir contra otros despachos."}},
+{"@type":"Question","name":"¿Qué pasa si el cliente no contrata?","acceptedAnswer":{"@type":"Answer","text":"Se factura la reunión calificada atendida, independientemente de si el cliente decide contratar. PILAR garantiza la reunión, no el cierre."}},
+{"@type":"Question","name":"¿Cómo verifican a los despachos?","acceptedAnswer":{"@type":"Answer","text":"Proceso de 4 etapas: identidad y registro vigente, especialidad real comprobable, capacidad de respuesta y seguimiento continuo de calidad."}}
+]}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Despachos: recibe reuniones con empresas que ya saben qué necesitan">
+<meta property="og:description" content="Deja de prospectar. PILAR diagnostica a cada empresa y te la conecta pre-calificada. Pagas solo por reunión atendida. El cliente te paga directo.">
+<meta property="og:url" content="https://pilarempresarial.mx/para-despachos">
+<meta property="og:image" content="https://pilarempresarial.mx/assets/og-pilar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="PILAR Empresarial">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Despachos: recibe reuniones con empresas que ya saben qué necesitan">
+<meta name="twitter:description" content="Deja de prospectar. PILAR diagnostica a cada empresa y te la conecta pre-calificada. Pagas solo por reunión atendida. El cliente te paga directo.">
+<meta name="twitter:image" content="https://pilarempresarial.mx/assets/og-pilar.jpg">
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WNWC499F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="nav b2b-nav"><div class="wrap nav-row">
+<a href="/para-despachos" class="brand"><svg class="mark" viewBox="0 0 32 32" fill="none"><rect x="3" y="14" width="26" height="3.4" rx="1.7" fill="#B3D800"/><rect x="14.3" y="5" width="3.4" height="22" rx="1.7" fill="#fff"/><circle cx="7.5" cy="22.5" r="4.2" fill="#B3D800"/><circle cx="24.5" cy="22.5" r="4.2" fill="#fff"/></svg>PILAR · Despachos</a>
+<nav class="nav-cta"><a href="/para-despachos/como-funciona" class="nav-link">Cómo funciona</a><a href="/para-despachos/registro" class="btn btn-primary">Solicitar alianza</a></nav>
+</div></header>
+<section class="b2b-hero">
+  <div class="wrap" style="max-width:720px">
+    <p class="eyebrow on-dark rise" style="color:var(--lima)">PILAR para Despachos</p>
+    <h1 class="rise d1" style="font-size:var(--fs-display);margin:.8rem 0">Deja de prospectar. Recibe reuniones con empresas que ya <span class="hl">saben qué necesitan.</span></h1>
+    <p class="hero-sub rise d2">PILAR diagnostica la salud de cada empresa con el Check-Up y solo entonces la conecta con el despacho correcto. Tú recibes reuniones calificadas —con agenda predefinida y contexto— sin invertir en marketing ni prospección.</p>
+    <div class="hero-cta rise d3">
+      <a href="/para-despachos/registro" class="btn btn-primary" data-cta="hero-cta">Solicitar mi alianza</a>
+      <a href="/para-despachos/como-funciona" class="btn btn-ghost" data-cta="hero-modelo">Ver el modelo →</a>
+    </div>
+    <div class="trust rise d4">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><path d="M5 12l5 5L20 7"/></svg> Sin costo por adelantado</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><path d="M5 12l5 5L20 7"/></svg> Pagas solo por reunión atendida</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><path d="M5 12l5 5L20 7"/></svg> Empresa pre-diagnosticada</span>
+    </div>
+  </div>
+</section>
+
+<div class="wrap" style="max-width:720px;margin-top:2.5rem">
+  <div class="tldr rise">
+    <div class="lbl">En resumen</div>
+    <p>PILAR es un marketplace que diagnostica a empresas mexicanas y las conecta con despachos aliados verificados. El despacho recibe reuniones calificadas y paga solo por reunión atendida (modelo CPQM). El cliente contrata y paga sus honorarios <strong>directamente al despacho</strong>; PILAR no intermedia el dinero.</p>
+  </div>
+</div>
+
+<section class="sec-dark">
+  <div class="wrap" style="max-width:720px;margin-inline:auto">
+    <div class="sec-head"><p class="eyebrow on-dark">El dolor que conoces</p><h2>La prospección consume tu tiempo y tu presupuesto.</h2></div>
+    <div class="pain-list">
+      <div class="pain-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg><p>La prospección es cara y lenta. Los leads llegan sin calificar.</p></div>
+      <div class="pain-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg><p>Hacer marketing profesional no es la especialidad de un despacho.</p></div>
+      <div class="pain-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg><p>Tu agenda se llena de reuniones con personas que aún no saben qué necesitan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:720px;margin-inline:auto">
+    <div class="sec-head"><p class="eyebrow">Lo que cambia con PILAR</p><h2>Cada empresa llega pre-diagnosticada.</h2></div>
+    <div class="benefit-grid">
+      <div class="benefit-card rise"><div class="bc-icon">🎯</div><h3>Pre-diagnosticada</h3><p>Cada empresa completó su Check-Up. Sabes su frente de riesgo antes de la reunión.</p>
+<div class="foto-banda">
+  <picture>
+    <source srcset="/assets/foto-despachos.webp" type="image/webp">
+    <img src="/assets/foto-despachos.jpg" alt="Socia de despacho profesional con su equipo" loading="lazy" decoding="async" width="1200" height="900">
+  </picture>
+</div>
+</div>
+      <div class="benefit-card rise d1"><div class="bc-icon">💰</div><h3>Sin costo por adelantado</h3><p>Pagas solo por reunión calificada atendida (CPQM). Sin suscripción inicial.</p></div>
+      <div class="benefit-card rise d2"><div class="bc-icon">✓</div><h3>Verificación real</h3><p>Entras a una red donde la confianza ya está construida ante el cliente.</p></div>
+      <div class="benefit-card rise d3"><div class="bc-icon">🏙️</div><h3>Por especialidad y plaza</h3><p>Solo recibes casos que encajan con tu especialidad, tamaño de cliente ideal y ciudad.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-navy">
+  <div class="wrap" style="max-width:720px;margin-inline:auto">
+    <div class="sec-head"><p class="eyebrow on-dark">El proceso</p><h2>Cómo funciona para el despacho.</h2></div>
+    <div class="model-steps">
+      <div class="ms-item rise"><div class="ms-num">1</div><div><h3>Solicitas tu alianza</h3><p>Completas el formulario de solicitud con tu especialidad, giro de clientes y plaza.</p></div></div>
+      <div class="ms-item rise d1"><div class="ms-num">2</div><div><h3>Verificación en 4 etapas</h3><p>Identidad · Especialidad real · Capacidad · Seguimiento continuo. Sin atajos.</p></div></div>
+      <div class="ms-item rise d2"><div class="ms-num">3</div><div><h3>Recibes reuniones calificadas</h3><p>Cada empresa llega con su diagnóstico, su frente de riesgo y el contexto de su caso.</p></div></div>
+      <div class="ms-item rise d3"><div class="ms-num">4</div><div><h3>Pagas solo por reunión atendida</h3><p>Facturamos normalmente a 24–48 h de la reunión. El cliente te paga directo a ti.</p></div></div>
+    </div>
+    <div style="margin-top:1.5rem;padding:1.2rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px">
+      <p style="color:#aeb6d2;font-size:.92rem"><strong style="color:#fff">Importante:</strong> El dinero del cliente nunca pasa por PILAR. El cliente contrata y paga sus honorarios directamente a tu despacho. PILAR cobra solo por la reunión calificada que entregó.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--white)">
+  <div class="wrap" style="max-width:720px;margin-inline:auto">
+    <div class="sec-head"><p class="eyebrow">Despachos en la red</p><h2>Lo que dicen los despachos aliados.</h2></div>
+    <div class="wa-grid" style="grid-template-columns:repeat(2,1fr)">
+      <div class="wa rise">
+        <div class="top"><div class="av">CG</div><div class="nm">C.P. Gabriel R.<small>Despacho Fiscal · CDMX</small></div></div>
+        <div class="bubble">Dejé de gastar en publicidad que no convertía. Las reuniones que llegan por PILAR ya vienen con el diagnóstico hecho. Cierro más con menos esfuerzo 🙏</div>
+        <div class="time">12:30 <span class="ck">✓✓</span></div>
+      </div>
+      <div class="wa rise d1">
+        <div class="top"><div class="av">LM</div><div class="nm">Lic. Laura M.<small>Despacho Laboral · Edomex</small></div></div>
+        <div class="bubble">Lo mejor es que solo me llegan casos de mi especialidad y mi zona. No pierdo tiempo en reuniones que no van a ningún lado. Pago solo por lo que atiendo 👌</div>
+        <div class="time">17:45 <span class="ck">✓✓</span></div>
+      </div>
+    </div>
+    <p class="disclaimer">Testimonios representativos de despachos en proceso de alianza · Identidades ilustrativas.</p>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--paper)">
+  <div class="wrap" style="max-width:720px;margin-inline:auto">
+    <div class="sec-head" style="margin-inline:auto;text-align:center">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2>El modelo, sin letras chiquitas.</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>¿Cuánto cuesta entrar a la red de PILAR?</summary><div class="a">No hay costo de entrada ni suscripción inicial. El modelo es CPQM: pagas únicamente por cada reunión calificada y matcheada que atiendes. El monto se define en el onboarding según tu especialidad y plaza.</div></details>
+      <details><summary>¿PILAR se queda con un porcentaje de mis honorarios?</summary><div class="a">No. El cliente contrata y paga sus honorarios directamente a tu despacho. PILAR nunca intermedia el dinero del cliente; solo cobra por la reunión calificada que te entregó.</div></details>
+      <details><summary>¿Qué es una "reunión calificada y matcheada"?</summary><div class="a">Es una reunión con una empresa que ya completó su Check-Up, tiene un frente de riesgo identificado y encaja con tu especialidad, tu tamaño de cliente ideal y tu ciudad. Llega con contexto, no en frío.</div></details>
+      <details><summary>¿Compito con otros despachos por el mismo caso?</summary><div class="a">No. La selección humana especializada asigna cada empresa al despacho correcto. No es una subasta: recibes los casos que encajan con tu perfil, sin competir contra 20 despachos iguales.</div></details>
+      <details><summary>¿Qué pasa si la reunión no se concreta o el cliente no contrata?</summary><div class="a">Se factura la reunión calificada atendida, independientemente de si el cliente decide contratar. La decisión de contratación es siempre del cliente; PILAR garantiza la reunión, no el cierre.</div></details>
+      <details><summary>¿Cómo verifican a los despachos?</summary><div class="a">Proceso de 4 etapas: identidad y registro vigente, especialidad real comprobable, capacidad de respuesta en los tiempos de PILAR y seguimiento continuo de calidad. No hay atajos.</div></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:620px;margin-inline:auto">
+    <div class="sec-head" style="text-align:center"><p class="eyebrow">¿Listo para empezar?</p><h2>Solicita tu alianza con PILAR.</h2></div>
+    <div style="text-align:center;margin-top:1.5rem">
+      <a href="/para-despachos/registro" class="btn btn-primary" style="font-size:1.05rem;padding:1rem 2rem" data-cta="main-cta">Solicitar mi alianza</a>
+      <p style="font-size:.85rem;color:var(--slate);margin-top:.8rem">Si hay encaje de especialidad y plaza, iniciamos la verificación.</p>
+      <a href="/para-despachos/como-funciona" style="display:block;margin-top:.8rem;font-size:.9rem;color:var(--lima-deep);font-weight:600">Ver el modelo completo →</a>
+    </div>
+  </div>
+</section>
+
+<div class="sticky-cta">
+  <a href="/para-despachos/registro" class="btn btn-primary" data-cta="sticky">Solicitar mi alianza</a>
+  <a href="/para-despachos/como-funciona" class="btn btn-ghost" data-cta="sticky-modelo">Ver el modelo</a>
+</div>
+<footer><div class="wrap"><div class="foot-row"><a href="/para-despachos" class="brand" style="font-size:1rem"><svg class="mark" viewBox="0 0 32 32" fill="none" style="width:24px;height:24px"><rect x="3" y="14" width="26" height="3.4" rx="1.7" fill="#B3D800"/><rect x="14.3" y="5" width="3.4" height="22" rx="1.7" fill="#cfd6ea"/><circle cx="7.5" cy="22.5" r="4.2" fill="#B3D800"/><circle cx="24.5" cy="22.5" r="4.2" fill="#cfd6ea"/></svg>PILAR · Para Despachos</a><div style="display:flex;gap:1rem;flex-wrap:wrap;font-size:.88rem"><a href="/para-despachos/como-funciona" style="color:#cfd6ea">Cómo funciona</a><a href="/para-despachos/registro" style="color:#cfd6ea">Solicitar alianza</a><a href="/aviso-de-privacidad" style="color:#cfd6ea">Privacidad</a></div></div><p class="foot-legal">Designed by <a href="https://soullensstudios.live" target="_blank" rel="noopener">Soul Lens</a> · Powered by <a href="https://xplorerstartups.ai" target="_blank" rel="noopener">Xplorers Startups</a></p><p class="foot-legal" style="margin-top:.3rem;opacity:.75">PILAR conecta; el despacho atiende. El cliente contrata y paga directamente al despacho.</p></div></footer>
+<script>
+window.dataLayer=window.dataLayer||[];
+document.querySelectorAll('[data-cta]').forEach(function(el){el.addEventListener('click',function(){window.dataLayer.push({event:'checkup_cta_click',page:'para-despachos',cta_location:el.getAttribute('data-cta')});});});
+</script>
+</body></html>

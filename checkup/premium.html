@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<!-- PILAR Empresarial v3.0 · Junio 2026 · pilarempresarial.mx -->
+
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Check-Up Premium · Diagnóstico a Fondo + Reunión Prioritaria | PILAR</title>
+<meta name="description" content="Diagnóstico a fondo de tus 5 pilares + reporte ejecutivo detallado + reunión prioritaria con el despacho aliado verificado. Gratis.">
+<link rel="canonical" href="https://pilarempresarial.mx/checkup/premium">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1A2348">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WNWC499F');</script>
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --navy:#1A2348;        /* dominante */
+  --ink:#0D1120;         /* secciones más oscuras */
+  --lima:#B3D800;        /* acento ácido — CTA / score */
+  --lima-deep:#8FAE00;
+  --paper:#F7F8FB;       /* fondo claro */
+  --white:#FFFFFF;
+  --slate:#5A627A;       /* texto cuerpo sobre claro */
+  --line:#E4E7F0;
+  --navy-12:rgba(26,35,72,.12);
+  --shadow:0 18px 50px -22px rgba(13,17,32,.45);
+  --shadow-sm:0 8px 24px -16px rgba(13,17,32,.4);
+  --r:18px; --r-sm:12px; --r-pill:999px;
+  --maxw:1120px;
+  --fs-display:clamp(2.1rem,1.2rem + 4.2vw,4.4rem);
+  --fs-h2:clamp(1.6rem,1.1rem + 2.2vw,2.7rem);
+  --fs-h3:clamp(1.15rem,1rem + .6vw,1.45rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Archivo',system-ui,-apple-system,sans-serif;
+  color:var(--navy);background:var(--paper);
+  line-height:1.6;font-size:1.0625rem;overflow-x:hidden;
+}
+h1,h2,h3,.display{font-family:'Bricolage Grotesque','Archivo',sans-serif;line-height:1.04;letter-spacing:-.02em;font-weight:700}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(18px,5vw,40px)}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lima-deep)}
+.eyebrow.on-dark{color:var(--lima)}
+.lima-text{color:var(--lima-deep)}
+.muted{color:var(--slate)}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-family:'Archivo';font-weight:700;font-size:1.02rem;
+  padding:.95rem 1.6rem;border-radius:var(--r-pill);border:2px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;line-height:1;text-align:center}
+.btn svg{width:1.05em;height:1.05em;flex:none}
+.btn-primary{background:var(--lima);color:var(--ink);box-shadow:0 10px 28px -10px rgba(179,216,0,.7)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(179,216,0,.85)}
+.btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{border-color:var(--lima);color:var(--lima);transform:translateY(-2px)}
+.btn-ghost-dark{background:transparent;color:var(--navy);border-color:var(--navy-12)}
+.btn-ghost-dark:hover{border-color:var(--navy);transform:translateY(-2px)}
+.btn-wa{background:#1FAE54;color:#fff}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(31,174,84,.7)}
+.btn-block{width:100%;justify-content:center}
+
+/* ============ REVEAL (CSS-only, animation-fill-mode:both) ============ */
+@media (prefers-reduced-motion:no-preference){
+  .rise{opacity:0;transform:translateY(22px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards;animation-fill-mode:both}
+  .rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}.rise.d4{animation-delay:.32s}.rise.d5{animation-delay:.40s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .arc-anim{animation:fillArc 1.6s ease .25s forwards;animation-fill-mode:both}
+  @keyframes fillArc{from{stroke-dashoffset:339}to{stroke-dashoffset:var(--arc-end)}}
+}
+
+/* ============ ANNOUNCE BAR ============ */
+.announce{background:var(--ink);color:#cfd6ea;font-size:.86rem;text-align:center;padding:.6rem 2.4rem .6rem 1rem;position:relative}
+.announce strong{color:var(--lima)}
+.announce button{position:absolute;right:.6rem;top:50%;transform:translateY(-50%);background:none;border:none;color:#8b93ad;font-size:1.1rem;cursor:pointer;line-height:1}
+
+/* ============ NAV ============ */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(26,35,72,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.brand .mark{width:30px;height:30px}
+.nav-cta{display:flex;align-items:center;gap:.7rem}
+.nav-cta .btn{padding:.6rem 1.1rem;font-size:.92rem}
+.nav-link{color:#cfd6ea;font-size:.92rem;font-weight:500}
+.nav-link:hover{color:#fff}
+
+/* ============ HERO ============ */
+.hero{background:
+   radial-gradient(900px 500px at 82% -10%,rgba(179,216,0,.16),transparent 60%),
+   linear-gradient(180deg,var(--navy),#141b3a);
+   color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(3rem,6vw,4.6rem);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero h1{font-size:var(--fs-display);margin:.9rem 0}
+.hero h1 .hl{color:var(--lima)}
+.hero-sub{font-size:clamp(1.05rem,1rem + .5vw,1.3rem);color:#d3d9ee;max-width:36ch;margin-bottom:1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.trust{display:flex;flex-wrap:wrap;gap:.5rem .65rem;font-size:.84rem;color:#aeb6d2}
+.trust span{display:inline-flex;align-items:center;gap:.35rem}
+.trust svg{width:14px;height:14px;color:var(--lima)}
+
+/* gauge card */
+.gauge-card{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));
+  border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:1.7rem 1.5rem 1.4rem;
+  box-shadow:var(--shadow);backdrop-filter:blur(8px)}
+.gauge-wrap{position:relative;width:230px;max-width:100%;margin:0 auto}
+.gauge-num{position:absolute;left:0;right:0;top:52%;text-align:center;font-family:'Bricolage Grotesque';font-weight:800;
+  font-size:3.1rem;color:#fff;line-height:1}
+.gauge-num small{display:block;font-family:'Archivo';font-weight:600;font-size:.72rem;letter-spacing:.12em;color:var(--lima);text-transform:uppercase;margin-top:.2rem}
+.gauge-card .cap{text-align:center;font-size:.82rem;color:#aeb6d2;margin-top:.9rem}
+.pillchips{display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.pillchip{font-size:.72rem;font-weight:600;padding:.32rem .6rem;border-radius:var(--r-pill);background:rgba(179,216,0,.14);color:var(--lima);border:1px solid rgba(179,216,0,.3)}
+
+/* ============ TLDR (AEO answer box) ============ */
+.tldr{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--lima);border-radius:var(--r-sm);
+  padding:1.2rem 1.3rem;margin-top:-2.2rem;position:relative;z-index:5;box-shadow:var(--shadow-sm)}
+.tldr .lbl{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lima-deep);margin-bottom:.35rem}
+.tldr p{font-size:1.02rem;color:var(--navy)}
+
+/* ============ SECTION SHELL ============ */
+section{padding:clamp(3rem,6.5vw,5rem) 0}
+.sec-head{max-width:62ch}
+.sec-head h2{font-size:var(--fs-h2);margin:.6rem 0 .7rem}
+.sec-head p{font-size:1.08rem;color:var(--slate)}
+.sec-dark{background:var(--ink);color:#fff}
+.sec-dark .sec-head p{color:#aeb6d2}
+.sec-navy{background:var(--navy);color:#fff}
+.sec-navy .sec-head p{color:#c3c9e2}
+
+/* ============ PAIN CARDS ============ */
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.pain{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:1.4rem}
+.pain .ic{width:46px;height:46px;border-radius:14px;background:rgba(179,216,0,.14);display:grid;place-items:center;margin-bottom:.9rem}
+.pain .ic svg{width:24px;height:24px;color:var(--lima)}
+.pain h3{font-size:1.12rem;margin-bottom:.4rem;color:#fff}
+.pain p{font-size:.96rem;color:#aeb6d2}
+.cost-row{display:flex;align-items:center;gap:1rem;margin-top:2rem;background:rgba(179,216,0,.1);border:1px dashed rgba(179,216,0,.4);border-radius:var(--r);padding:1.2rem 1.4rem}
+.cost-row .big{font-family:'Bricolage Grotesque';font-weight:800;font-size:2.6rem;color:var(--lima);line-height:1}
+.cost-row p{font-size:1rem;color:#d3d9ee}
+
+/* ============ STEPS ============ */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;counter-reset:step}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.5rem 1.3rem;position:relative}
+.step .n{font-family:'Bricolage Grotesque';font-weight:800;font-size:1rem;width:36px;height:36px;border-radius:10px;
+  background:var(--navy);color:var(--lima);display:grid;place-items:center;margin-bottom:.9rem}
+.step h3{font-size:1.08rem;margin-bottom:.35rem}
+.step p{font-size:.94rem;color:var(--slate)}
+.step .meta{font-size:.8rem;font-weight:700;color:var(--lima-deep);margin-top:.5rem}
+
+/* ============ OFFER / VALUE STACK ============ */
+.offer{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;margin-top:2.2rem}
+.stack{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;box-shadow:var(--shadow-sm)}
+.stack h3{font-size:1.2rem;margin-bottom:1rem}
+.stack ul{list-style:none;display:grid;gap:.7rem}
+.stack li{display:flex;gap:.7rem;font-size:1rem;align-items:flex-start}
+.stack li svg{width:22px;height:22px;color:var(--lima-deep);flex:none;margin-top:1px}
+.guarantee{background:linear-gradient(170deg,var(--navy),#202a55);color:#fff;border-radius:var(--r);padding:1.7rem;box-shadow:var(--shadow)}
+.guarantee .seal{width:54px;height:54px;border-radius:50%;background:rgba(179,216,0,.16);display:grid;place-items:center;margin-bottom:1rem}
+.guarantee .seal svg{width:28px;height:28px;color:var(--lima)}
+.guarantee h3{font-size:1.25rem;margin-bottom:.7rem}
+.guarantee ul{list-style:none;display:grid;gap:.6rem}
+.guarantee li{display:flex;gap:.6rem;font-size:.98rem;color:#dde2f3;align-items:flex-start}
+.guarantee li svg{width:20px;height:20px;color:var(--lima);flex:none;margin-top:2px}
+
+/* ============ VERIFY ============ */
+.verify-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.vstep{text-align:left;padding:1.3rem;border-radius:var(--r);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.vstep .n{font-family:'Bricolage Grotesque';font-weight:800;color:var(--lima);font-size:1.3rem;margin-bottom:.4rem}
+.vstep h3{font-size:1.02rem;color:#fff;margin-bottom:.3rem}
+.vstep p{font-size:.9rem;color:#aeb6d2}
+
+/* ============ SOCIAL PROOF (WhatsApp) ============ */
+.wa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2.2rem}
+.wa{background:#E7F4EA;border-radius:18px;padding:1rem 1rem 1.1rem;border:1px solid #cfe6d5;position:relative}
+.wa .top{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.wa .av{width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--lima);display:grid;place-items:center;font-weight:700;font-family:'Bricolage Grotesque';font-size:.95rem}
+.wa .nm{font-size:.9rem;font-weight:700;color:#0d3a1c}
+.wa .nm small{display:block;font-weight:500;color:#3c6b48;font-size:.76rem}
+.wa .bubble{background:#fff;border-radius:4px 14px 14px 14px;padding:.7rem .8rem;font-size:.92rem;color:#15321f;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.wa .time{font-size:.7rem;color:#5b8468;text-align:right;margin-top:.35rem}
+.wa .time .ck{color:#34b7f1;font-weight:700}
+.disclaimer{font-size:.78rem;color:var(--slate);text-align:center;margin-top:1.4rem;font-style:italic}
+
+/* ============ FAQ ============ */
+.faq{max-width:780px;margin:2.2rem auto 0}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:.7rem;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:1.05rem 1.2rem;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.05rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;color:var(--lima-deep);transition:transform .2s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 1.2rem 1.15rem;color:var(--slate);font-size:.98rem}
+
+/* ============ MICRO FORM ============ */
+.midform{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;max-width:620px;margin:2rem auto 0;box-shadow:var(--shadow-sm)}
+.midform h3{font-size:1.25rem;margin-bottom:.3rem;text-align:center}
+.midform p{text-align:center;color:var(--slate);font-size:.95rem;margin-bottom:1.1rem}
+.midform .fields{display:grid;gap:.7rem}
+.midform input,.midform select{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:var(--r-sm);font-family:'Archivo';font-size:1rem;color:var(--navy)}
+.midform input:focus,.midform select:focus{outline:none;border-color:var(--lima-deep)}
+.midform .note{font-size:.78rem;color:var(--slate);text-align:center;margin-top:.7rem}
+.midform .ok{display:none;text-align:center;padding:1rem;color:var(--lima-deep);font-weight:700}
+
+/* ============ FINAL CTA ============ */
+.final{background:radial-gradient(700px 400px at 50% 0%,rgba(179,216,0,.18),transparent 60%),var(--ink);color:#fff;text-align:center}
+.final h2{font-size:var(--fs-h2);max-width:20ch;margin:0 auto .8rem}
+.final p{color:#aeb6d2;max-width:48ch;margin:0 auto 1.6rem;font-size:1.08rem}
+.final .hero-cta{justify-content:center}
+
+/* ============ FOOTER ============ */
+footer{background:var(--ink);color:#8b93ad;padding:2.4rem 0;border-top:1px solid rgba(255,255,255,.07);font-size:.86rem}
+.foot-row{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+.foot-row a{color:#cfd6ea}.foot-row a:hover{color:var(--lima)}
+.foot-legal{font-size:.8rem;margin-top:1rem;color:#6b7290}
+
+/* ============ STICKY MOBILE CTA ============ */
+.sticky-cta{display:none}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr}
+  .gauge-card{order:-1;max-width:340px;margin-inline:auto}
+  .pain-grid,.steps,.verify-grid,.wa-grid{grid-template-columns:1fr}
+  .offer{grid-template-columns:1fr}
+  .nav-link{display:none}
+  .cost-row{flex-direction:column;text-align:center}
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:.6rem;padding:.7rem .9rem;
+    background:rgba(13,17,32,.96);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.1)}
+  .sticky-cta .btn{flex:1;padding:.85rem 1rem;font-size:.95rem}
+  body{padding-bottom:74px}
+}
+@media (max-width:980px) and (min-width:761px){
+  .pain-grid,.steps,.verify-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+.ck-wrap{max-width:640px;margin:0 auto;padding:2.5rem clamp(18px,5vw,40px) 4rem}
+.ck-prog{height:6px;background:rgba(26,35,72,.12);border-radius:999px;margin:1.5rem 0 .5rem;overflow:hidden}
+.ck-fill{height:100%;border-radius:999px;background:var(--lima);transition:width .4s cubic-bezier(.2,.7,.2,1)}
+.ck-label{font-size:.82rem;color:var(--slate);margin-bottom:1.2rem}
+.ck-pilar-badge{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem}
+.badge-fiscal{background:rgba(59,130,246,.12);color:#2563eb}
+.badge-laboral{background:rgba(34,197,94,.12);color:#15803d}
+.badge-contable{background:rgba(234,179,8,.12);color:#a16207}
+.badge-juridico{background:rgba(168,85,247,.12);color:#7c3aed}
+.badge-patrimonial{background:rgba(249,115,22,.12);color:#c2410c}
+.ck-q{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:clamp(1.1rem,1rem + 1.2vw,1.45rem);line-height:1.2;color:var(--navy);margin-bottom:1.2rem}
+.ck-opts{display:grid;gap:.65rem}
+.ck-opt{display:flex;align-items:center;gap:.8rem;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;cursor:pointer;font-size:1rem;font-family:"Archivo";color:var(--navy);transition:border-color .15s,background .15s,transform .1s;text-align:left;width:100%}
+.ck-opt:hover{border-color:var(--lima-deep);background:rgba(179,216,0,.06);transform:translateX(3px)}
+.ck-opt .ico{font-size:1.3rem;flex:none}
+.ck-opt.si{border-color:#22c55e;background:#f0fdf4}
+.ck-opt.parcial{border-color:#eab308;background:#fefce8}
+.ck-opt.no{border-color:#ef4444;background:#fef2f2}
+.ck-opt.noseguro{border-color:#94a3b8;background:#f8fafc}
+.ck-nav{display:flex;justify-content:space-between;align-items:center;margin-top:1.4rem}
+.ck-back{background:none;border:none;color:var(--slate);font-family:"Archivo";font-size:.94rem;cursor:pointer;padding:.5rem;border-radius:8px}
+.ck-back:hover{color:var(--navy);background:var(--line)}
+.block{display:none!important}
+/* result */
+.res-score{font-family:"Bricolage Grotesque";font-size:5.5rem;font-weight:800;line-height:1;color:var(--navy)}
+.res-level{font-size:1.1rem;font-weight:700;margin:.3rem 0 .8rem}
+.res-msg{font-size:1.05rem;color:var(--slate);max-width:44ch;margin:.6rem auto 0}
+.pilar-bars{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem;margin:2rem 0}
+.pb{text-align:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem .6rem}
+.pb .pb-score{font-family:"Bricolage Grotesque";font-weight:800;font-size:1.6rem;margin-bottom:.2rem}
+.pb .pb-bar{height:6px;background:var(--line);border-radius:999px;margin:.4rem 0;overflow:hidden}
+.pb .pb-fill{height:100%;border-radius:999px;transition:width 1s}
+.pb .pb-name{font-size:.72rem;color:var(--slate)}
+.pb .pb-cta{font-size:.7rem;font-weight:700;color:var(--lima-deep);margin-top:.5rem;display:block}
+.res-form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.5rem;max-width:480px;margin:1.5rem auto 0;box-shadow:0 8px 24px -16px rgba(13,17,32,.25)}
+@media(max-width:600px){.pilar-bars{grid-template-columns:repeat(3,1fr)}.res-score{font-size:4rem}}
+/* premium extras */
+.pm-field{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;font-family:"Archivo";font-size:.98rem;color:var(--navy);margin-bottom:.7rem}
+.pm-field:focus{outline:none;border-color:var(--lima-deep)}
+.pm-label{font-size:.9rem;font-weight:600;color:var(--navy);margin-bottom:.3rem;display:block}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"PILAR Empresarial","url":"https://pilarempresarial.mx"}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Check-Up Premium · Diagnóstico a Fondo + Reunión Prioritaria | PILAR">
+<meta property="og:description" content="Diagnóstico a fondo de tus 5 pilares + reporte ejecutivo detallado + reunión prioritaria con el despacho aliado verificado. Gratis.">
+<meta property="og:url" content="https://pilarempresarial.mx/checkup/premium">
+<meta property="og:image" content="https://pilarempresarial.mx/assets/og-pilar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="PILAR Empresarial">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Check-Up Premium · Diagnóstico a Fondo + Reunión Prioritaria | PILAR">
+<meta name="twitter:description" content="Diagnóstico a fondo de tus 5 pilares + reporte ejecutivo detallado + reunión prioritaria con el despacho aliado verificado. Gratis.">
+<meta name="twitter:image" content="https://pilarempresarial.mx/assets/og-pilar.jpg">
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WNWC499F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="nav"><div class="wrap nav-row">
+  <a href="/" class="brand"><svg class="mark" viewBox="0 0 32 32" fill="none"><rect x="3" y="14" width="26" height="3.4" rx="1.7" fill="#B3D800"/><rect x="14.3" y="5" width="3.4" height="22" rx="1.7" fill="#fff"/><circle cx="7.5" cy="22.5" r="4.2" fill="#B3D800"/><circle cx="24.5" cy="22.5" r="4.2" fill="#fff"/></svg>PILAR</a>
+  <nav class="nav-cta"><a href="/" class="nav-link">Inicio</a><a href="/checkup" class="btn btn-primary">Check-Up gratis</a></nav>
+</div></header>
+<div class="ck-wrap">
+  <div id="intro">
+    <p class="eyebrow" style="margin-bottom:.5rem">Check-Up Premium</p>
+    <h1 style="font-size:var(--fs-h2);margin:.4rem 0 .8rem">Diagnóstico a fondo. Reporte ejecutivo. Reunión prioritaria.</h1>
+    <p style="color:var(--slate);margin-bottom:1.2rem">Las 20 preguntas del Check-Up Completo más contexto de tu empresa para un diagnóstico más preciso. Recibirás un reporte ejecutivo detallado y una reunión prioritaria con el despacho aliado verificado correcto para tu caso.</p>
+    <div style="background:rgba(179,216,0,.08);border:1px solid rgba(179,216,0,.3);border-radius:12px;padding:1rem 1.2rem;margin-bottom:1.5rem">
+      <p style="font-size:.95rem;color:var(--navy)">✓ 20 preguntas · ✓ Contexto de tu empresa · ✓ Reporte ejecutivo · ✓ Reunión prioritaria · ✓ Gratis</p>
+    </div>
+    <button class="btn btn-primary" onclick="startPm()">Empezar mi Check-Up Premium</button>
+  </div>
+  <div id="ctx-form" class="block">
+    <p class="eyebrow" style="margin-bottom:.5rem">Paso 1 de 2 · Contexto</p>
+    <h2 style="font-size:var(--fs-h3);margin:.4rem 0 1rem">Cuéntanos un poco de tu empresa.</h2>
+    <form id="ctxForm" novalidate>
+      <label class="pm-label">Giro o industria</label>
+      <select class="pm-field" name="giro" required>
+        <option value="" disabled selected>Selecciona tu giro</option>
+        <option>Construcción</option><option>Hospitality (hotel/restaurante)</option>
+        <option>Clínica o consultorio</option><option>E-commerce</option>
+        <option>Tech / software / startup</option><option>Manufactura</option>
+        <option>Comercio / retail</option><option>Servicios profesionales</option>
+        <option>Real estate / inmobiliaria</option><option>Otro</option>
+      </select>
+      <label class="pm-label">Facturación anual aproximada</label>
+      <select class="pm-field" name="facturacion" required>
+        <option value="" disabled selected>Rango de facturación</option>
+        <option>Menos de $1M MXN</option><option>$1M–$5M MXN</option>
+        <option>$5M–$20M MXN</option><option>$20M–$100M MXN</option>
+        <option>Más de $100M MXN</option>
+      </select>
+      <label class="pm-label">Número de empleados</label>
+      <select class="pm-field" name="empleados" required>
+        <option value="" disabled selected>Número de empleados</option>
+        <option>Solo yo (PFAE)</option><option>1–5</option>
+        <option>6–20</option><option>21–100</option><option>Más de 100</option>
+      </select>
+      <label class="pm-label">Ciudad / plaza</label>
+      <select class="pm-field" name="ciudad" required>
+        <option value="" disabled selected>Tu ciudad</option>
+        <option>Ciudad de México</option><option>Estado de México</option>
+        <option>Yucatán</option><option>Cancún</option><option>Otra</option>
+      </select>
+      <label class="pm-label">¿Cuál es tu mayor preocupación hoy? <span style="font-weight:400;color:var(--slate)">(opcional)</span></label>
+      <textarea class="pm-field" name="preocupacion" placeholder="Describe brevemente tu situación o duda más urgente..." rows="3" style="resize:vertical"></textarea>
+      <button type="submit" class="btn btn-primary btn-block">Continuar al diagnóstico →</button>
+    </form>
+  </div>
+  <div id="quiz" class="block">
+    <div style="background:rgba(179,216,0,.08);border:1px solid rgba(179,216,0,.25);border-radius:10px;padding:.6rem 1rem;margin-bottom:1rem;font-size:.85rem;color:var(--navy)">Paso 2 de 2 · Diagnóstico</div>
+    <div class="ck-prog"><div class="ck-fill" id="fill" style="width:0%"></div></div>
+    <div class="ck-label" id="qlabel">Pregunta 1 de 20</div>
+    <span class="ck-pilar-badge" id="qbadge"></span>
+    <p class="ck-q" id="qtxt"></p>
+    <div class="ck-opts" id="qopts"></div>
+    <div class="ck-nav"><button class="ck-back" id="backbtn" onclick="prevQ()" style="display:none">← Anterior</button><span></span></div>
+  </div>
+  <div id="result" class="block" style="text-align:center;padding:.5rem 0 2rem">
+    <div style="background:rgba(179,216,0,.1);border:1px solid rgba(179,216,0,.3);border-radius:14px;padding:1rem 1.2rem;margin-bottom:1.5rem;font-size:.94rem;color:var(--navy)">
+      ⭐ <strong>Check-Up Premium completado.</strong> Recibirás tu reporte ejecutivo detallado por WhatsApp.
+    </div>
+    <p class="eyebrow" style="margin-bottom:.4rem">Tu Salud Empresarial</p>
+    <div class="res-score" id="rscore">—</div>
+    <div class="res-level" id="rlevel"></div>
+    <div class="res-msg" id="rmsg"></div>
+    <div class="pilar-bars" id="rbars"></div>
+    <div class="res-form">
+      <p style="font-weight:700;font-size:1.05rem;margin-bottom:.3rem">Reunión prioritaria con el despacho correcto.</p>
+      <p style="color:var(--slate);font-size:.9rem;margin-bottom:1rem">Gratis · sin compromiso de contratación · decides tú.</p>
+      <form id="rForm" novalidate>
+        <input class="pm-field" type="text" name="nombre" placeholder="Tu nombre" required>
+        <input class="pm-field" type="tel" name="whatsapp" placeholder="WhatsApp (10 dígitos)" required inputmode="numeric">
+        <button type="submit" class="btn btn-primary btn-block" data-cta="premium-result">Agendar mi reunión prioritaria · Gratis</button>
+      </form>
+      <div id="rOk" style="display:none;color:var(--lima-deep);font-weight:700;padding:.8rem">✓ ¡Perfecto! Recibirás tu reporte y te confirmaremos la reunión por WhatsApp.</div>
+      <p style="font-size:.74rem;color:var(--slate);margin-top:.7rem">Tu Score es orientativo. El despacho aliado hace el diagnóstico formal. Datos tratados conforme a la LFPDPPP.</p>
+    </div>
+  </div>
+</div>
+<footer><div class="wrap">
+  <div class="foot-row"><a href="/" class="brand" style="font-size:1rem"><svg class="mark" viewBox="0 0 32 32" fill="none" style="width:24px;height:24px"><rect x="3" y="14" width="26" height="3.4" rx="1.7" fill="#B3D800"/><rect x="14.3" y="5" width="3.4" height="22" rx="1.7" fill="#cfd6ea"/><circle cx="7.5" cy="22.5" r="4.2" fill="#B3D800"/><circle cx="24.5" cy="22.5" r="4.2" fill="#cfd6ea"/></svg>PILAR Empresarial</a>
+  <div style="display:flex;gap:1rem;flex-wrap:wrap;font-size:.88rem"><a href="/checkup" style="color:#cfd6ea">Check-Up</a><a href="/diagnostico-fiscal-empresa" style="color:#cfd6ea">Fiscal</a><a href="/pyme" style="color:#cfd6ea">PyME</a><a href="/aviso-de-privacidad" style="color:#cfd6ea">Privacidad</a></div></div>
+  <p class="foot-legal">Designed by <a href="https://soullensstudios.live" target="_blank" rel="noopener">Soul Lens</a> · Powered by <a href="https://xplorerstartups.ai" target="_blank" rel="noopener">Xplorers Startups</a></p>
+  <p class="foot-legal" style="margin-top:.3rem;opacity:.75">PILAR diagnostica, cuantifica y conecta. La atención de cada caso corresponde al despacho aliado verificado.</p>
+</div></footer>
+<script>
+var QS=[
+  {pilar:"fiscal",label:"Fiscal",code:"F1",q:"¿Has recibido cartas o requerimientos del SAT en los últimos 12 meses?"},
+  {pilar:"fiscal",label:"Fiscal",code:"F2",q:"¿Tienes certeza de que tu régimen fiscal es el óptimo para tu nivel de ingresos?"},
+  {pilar:"fiscal",label:"Fiscal",code:"F3",q:"¿Revisas que tus CFDI emitidos y recibidos cuadren con tu contabilidad?"},
+  {pilar:"fiscal",label:"Fiscal",code:"F4",q:"¿Tu Opinión de Cumplimiento (32-D) está en positivo y al día?"},
+  {pilar:"laboral",label:"Laboral",code:"L1",q:"¿Tus contratos laborales están actualizados conforme a la reforma vigente?"},
+  {pilar:"laboral",label:"Laboral",code:"L2",q:"¿Pagas las cuotas obrero-patronales al IMSS sobre los salarios reales?"},
+  {pilar:"laboral",label:"Laboral",code:"L3",q:"¿Tienes finiquitos y documentación de bajas correctamente soportados?"},
+  {pilar:"laboral",label:"Laboral",code:"L4",q:"¿Cumples con NOM-037 (teletrabajo), Ley Silla y reparto de PTU?"},
+  {pilar:"contable",label:"Contable",code:"C1",q:"¿Recibes estados financieros claros al menos cada mes?"},
+  {pilar:"contable",label:"Contable",code:"C2",q:"¿Tu contabilidad refleja la operación real del negocio, no solo lo fiscal?"},
+  {pilar:"contable",label:"Contable",code:"C3",q:"¿Tienes visibilidad de tu flujo de efectivo y tu rentabilidad?"},
+  {pilar:"contable",label:"Contable",code:"C4",q:"¿Confías en que tu información contable soportaría una revisión?"},
+  {pilar:"juridico",label:"Jurídico",code:"J1",q:"¿Tus contratos con clientes y proveedores tienen cláusulas de protección?"},
+  {pilar:"juridico",label:"Jurídico",code:"J2",q:"¿La estructura legal de tu empresa está bien definida y vigente?"},
+  {pilar:"juridico",label:"Jurídico",code:"J3",q:"¿Tu marca y tu propiedad intelectual están registradas?"},
+  {pilar:"juridico",label:"Jurídico",code:"J4",q:"¿Tus contratos definen jurisdicción y mecanismo de resolución de conflictos?"},
+  {pilar:"patrimonial",label:"Patrimonial",code:"P1",q:"¿Tu patrimonio personal está separado legalmente del de tu empresa?"},
+  {pilar:"patrimonial",label:"Patrimonial",code:"P2",q:"¿Cuentas con una estructura adecuada (fideicomiso, sociedad) para tus activos?"},
+  {pilar:"patrimonial",label:"Patrimonial",code:"P3",q:"¿Tienes un plan de sucesión o testamento empresarial?"},
+  {pilar:"patrimonial",label:"Patrimonial",code:"P4",q:"¿Tus inversiones e inmuebles están estructurados para resistir un imprevisto?"}
+];
+var ctxData={};
+var BADGE_CLS={fiscal:"badge-fiscal",laboral:"badge-laboral",contable:"badge-contable",juridico:"badge-juridico",patrimonial:"badge-patrimonial"};
+var PILAR_LABELS={fiscal:"Fiscal",laboral:"Laboral",contable:"Contable",juridico:"Jurídico",patrimonial:"Patrimonial"};
+var PILAR_SLUGS={fiscal:"diagnostico-fiscal-empresa",laboral:"diagnostico-laboral-empresa",contable:"diagnostico-contable-empresa",juridico:"diagnostico-juridico-empresa",patrimonial:"diagnostico-patrimonial-empresa"};
+var LEVELS=["Riesgo alto","Fundamentos básicos","En orden, con focos","Sólido","Óptimo"];
+var LEVEL_COLORS=["#ef4444","#f97316","#eab308","#22c55e","#16a34a"];
+var MSGS=["Tu empresa tiene riesgos activos en varios pilares. Conviene atenderlos pronto.","Tienes bases importantes por reforzar. Te conectamos con el especialista adecuado.","Vas por buen camino, con focos puntuales que conviene cerrar.","Tu empresa está sólida. Quedan optimizaciones valiosas.","Excelente salud empresarial. Te conectamos con despachos de alto nivel."];
+var cur=0,answers=[];
+function startPm(){document.getElementById("intro").classList.add("block");document.getElementById("ctx-form").classList.remove("block");}
+document.getElementById("ctxForm").addEventListener("submit",function(e){
+  e.preventDefault();if(!this.checkValidity()){this.reportValidity();return;}
+  ctxData=Object.fromEntries(new FormData(this).entries());
+  document.getElementById("ctx-form").classList.add("block");document.getElementById("quiz").classList.remove("block");renderQ();
+});
+function renderQ(){
+  var q=QS[cur];
+  document.getElementById("fill").style.width=(cur/QS.length*100)+"%";
+  document.getElementById("qlabel").textContent="Pregunta "+(cur+1)+" de "+QS.length;
+  var b=document.getElementById("qbadge");b.textContent=q.label;b.className="ck-pilar-badge "+BADGE_CLS[q.pilar];
+  document.getElementById("qtxt").textContent=q.q;
+  var opts=document.getElementById("qopts");opts.innerHTML="";
+  var icons=["✅","🟡","🔴","⚪"],vals=[1,.5,0,0],labels=["Sí","Parcialmente","No","No estoy seguro"];
+  labels.forEach(function(lbl,i){
+    var b=document.createElement("button");b.className="ck-opt";
+    b.innerHTML='<span class="ico">'+icons[i]+'</span><span>'+lbl+'</span>';
+    b.addEventListener("click",function(){answers[cur]={pilar:q.pilar,val:vals[i]};nextQ();});
+    opts.appendChild(b);
+  });
+  document.getElementById("backbtn").style.display=cur>0?"block":"none";
+}
+function nextQ(){cur++;if(cur>=QS.length)showResult();else renderQ();}
+function prevQ(){if(cur>0){cur--;renderQ();}}
+function showResult(){
+  document.getElementById("quiz").classList.add("block");document.getElementById("result").classList.remove("block");
+  var totals={},counts={};
+  answers.forEach(function(a){totals[a.pilar]=(totals[a.pilar]||0)+a.val;counts[a.pilar]=(counts[a.pilar]||0)+1;});
+  var pilars=["fiscal","laboral","contable","juridico","patrimonial"];var global=0,bars="";
+  pilars.forEach(function(p){
+    var sc=counts[p]?Math.round((totals[p]||0)/counts[p]*100):0;global+=sc;
+    var col=sc<26?"#ef4444":sc<51?"#f97316":sc<71?"#eab308":"#22c55e";
+    bars+='<div class="pb"><div class="pb-score" style="color:'+col+'">'+sc+'</div><div class="pb-bar"><div class="pb-fill" style="width:'+sc+'%;background:'+col+'"></div></div><div class="pb-name">'+PILAR_LABELS[p]+'</div><a class="pb-cta" href="/'+PILAR_SLUGS[p]+'">Ver pilar →</a></div>';
+  });
+  global=Math.round(global/5);
+  var lvl=global<26?0:global<51?1:global<71?2:global<86?3:4;
+  document.getElementById("rscore").textContent=global;
+  document.getElementById("rlevel").innerHTML='<span style="color:'+LEVEL_COLORS[lvl]+'">'+LEVELS[lvl]+'</span>';
+  document.getElementById("rmsg").textContent=MSGS[lvl];
+  document.getElementById("rbars").innerHTML=bars;
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:"checkup_completed",version:"premium",score:global,giro:ctxData.giro||""});
+}
+document.getElementById("rForm").addEventListener("submit",function(e){
+  e.preventDefault();if(!this.checkValidity()){this.reportValidity();return;}
+  var data=Object.fromEntries(new FormData(this).entries());
+  Object.assign(data,ctxData);data.pilar="general";data.fuente="checkup-premium";data.tipo_form="checkup-premium";
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:"lead_submit",pilar:"general",source:"checkup-premium",form:"result"});
+  if(window.PILAR&&window.PILAR.submitLead){window.PILAR.submitLead(data,"/gracias");}
+  else{this.style.display="none";document.getElementById("rOk").style.display="block";}
+});
+window.dataLayer=window.dataLayer||[];
+</script>
+<script src="/leads.js" defer></script>
+</body></html>

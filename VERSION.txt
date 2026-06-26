@@ -1,0 +1,56 @@
+PILAR Empresarial · Ecosistema Web
+Versión: v3.0 FINAL (CX-optimizado)
+Fecha: Junio 2026
+Repo: github.com/soyedzam/pilar-empresarial-v3.5
+
+74 HTML · Sitemap Maestro v2 al 100%
+
+═══ AUDITORÍA FINAL ═══
+Score Técnico + CX: 99/100
+
+TÉCNICA (100%):
+  GTM · Footer · Canonical · animation-fill-mode
+  Ed Zam oculto · Schema JSON-LD · Promises Framework · v3.0
+
+CUSTOMER EXPERIENCE (100%):
+  CX Webhook         → 22/22 formularios
+  WA testimonios T2  → 5/5 urgencias
+  WA en Resultado    → ✅ pico de conversión
+  Gracias warm-up    → expectativa + testimonio + 3 lecturas
+  Para Despachos     → FAQ CPQM + 2 trust cards + sticky
+  Sticky contenido   → 31/31 (Centro + Reforma)
+  FAQ en Centro      → 13/13 artículos + schema
+  Cross-linking      → "Sigue leyendo" en 13 artículos
+  Schema FAQPage     → 28 páginas
+  Home schema        → Organization + WebSite + FAQ
+
+BLOQUES:
+  Núcleo conversión       8
+  5 Pilares T1            5
+  Urgencias T2            5  (ahora con WA testimonios)
+  Nodos ecosistema        8
+  Centro editorial       14  (ahora con FAQ + cross-linking)
+  Reforma 2026           18  (ahora con sticky)
+  Confianza/Despachos     3
+  Institucional           6
+  Legal                   4
+  Para Despachos B2B      3  (ahora con FAQ + trust)
+  ─────────────────────────
+  TOTAL                  74 HTML
+
+DEPLOY: git push → Cloudflare Pages auto-deploy
+PRE-TRÁFICO: GA4 + Meta Pixel en GTM · WA Business confirm
+
+Designed by Soul Lens (soullensstudios.live)
+Powered by Xplorers Startups (xplorerstartups.ai)
+
+═══ IMÁGENES REALES MONTADAS (v3.5) ═══
+7 imágenes optimizadas WebP + JPG fallback:
+  foto-laboral    → Pilar Laboral + T2 demanda
+  foto-sellers    → Nodo Sellers + PyME e-commerce
+  foto-juridico   → Pilar Jurídico + Patrimonial
+  foto-despachos  → Home + Para Despachos + Despachos Aliados
+  foto-hospitality→ PyME Hospitality
+  team-pilar      → /quienes-somos (hero) + OG al compartir
+  team-pilar-2    → /quienes-somos (sección cultura)
+11 páginas con foto · loading=lazy · picture WebP+JPG

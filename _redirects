@@ -1,0 +1,25 @@
+# PILAR Empresarial — Cloudflare Pages Redirects
+/diagnostico-fiscal                 /diagnostico-fiscal-empresa         301
+/fiscal                             /diagnostico-fiscal-empresa         301
+/laboral                            /diagnostico-laboral-empresa        301
+/contable                           /diagnostico-contable-empresa       301
+/juridico                           /diagnostico-juridico-empresa       301
+/patrimonial                        /diagnostico-patrimonial-empresa    301
+/carta-del-sat                      /requerimiento-del-sat-que-hacer    301
+/carta-del-sat-que-hacer            /requerimiento-del-sat-que-hacer    301
+/sat                                /requerimiento-del-sat-que-hacer    301
+/demanda-laboral                    /demanda-laboral-empresa-que-hacer  301
+/cambiar-contador                   /cambiar-de-contador-empresa        301
+/privacidad                         /aviso-de-privacidad                301
+/faq                                /preguntas-frecuentes               301
+/terminos                           /terminos-y-condiciones             301
+/cookies                            /politica-de-cookies                301
+/*                                  /404.html                           404
+
+/centro/                            /centro                             301
+/para-despachos/                    /para-despachos                     301
+/real/                              /real                               301
+/sellers/                           /sellers                            301
+/health/                            /health                             301
+/fiscal-premium/                    /fiscal-premium                     301
+/reforma/                           /reforma-fiscal-2026                301
