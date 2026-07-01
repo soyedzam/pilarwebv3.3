@@ -309,45 +309,7 @@ footer{background:var(--ink);color:#8b93ad;padding:2.4rem 0;border-top:1px solid
     </div>
     <button class="btn btn-primary" onclick="startPm()">Empezar mi Check-Up Premium</button>
   </div>
-  <div id="ctx-form" class="block">
-    <p class="eyebrow" style="margin-bottom:.5rem">Paso 1 de 2 · Contexto</p>
-    <h2 style="font-size:var(--fs-h3);margin:.4rem 0 1rem">Cuéntanos un poco de tu empresa.</h2>
-    <form id="ctxForm" novalidate>
-      <label class="pm-label">Giro o industria</label>
-      <select class="pm-field" name="giro" required>
-        <option value="" disabled selected>Selecciona tu giro</option>
-        <option>Construcción</option><option>Hospitality (hotel/restaurante)</option>
-        <option>Clínica o consultorio</option><option>E-commerce</option>
-        <option>Tech / software / startup</option><option>Manufactura</option>
-        <option>Comercio / retail</option><option>Servicios profesionales</option>
-        <option>Real estate / inmobiliaria</option><option>Otro</option>
-      </select>
-      <label class="pm-label">Facturación anual aproximada</label>
-      <select class="pm-field" name="facturacion" required>
-        <option value="" disabled selected>Rango de facturación</option>
-        <option>Menos de $1M MXN</option><option>$1M–$5M MXN</option>
-        <option>$5M–$20M MXN</option><option>$20M–$100M MXN</option>
-        <option>Más de $100M MXN</option>
-      </select>
-      <label class="pm-label">Número de empleados</label>
-      <select class="pm-field" name="empleados" required>
-        <option value="" disabled selected>Número de empleados</option>
-        <option>Solo yo (PFAE)</option><option>1–5</option>
-        <option>6–20</option><option>21–100</option><option>Más de 100</option>
-      </select>
-      <label class="pm-label">Ciudad / plaza</label>
-      <select class="pm-field" name="ciudad" required>
-        <option value="" disabled selected>Tu ciudad</option>
-        <option>Ciudad de México</option><option>Estado de México</option>
-        <option>Yucatán</option><option>Cancún</option><option>Otra</option>
-      </select>
-      <label class="pm-label">¿Cuál es tu mayor preocupación hoy? <span style="font-weight:400;color:var(--slate)">(opcional)</span></label>
-      <textarea class="pm-field" name="preocupacion" placeholder="Describe brevemente tu situación o duda más urgente..." rows="3" style="resize:vertical"></textarea>
-      <button type="submit" class="btn btn-primary btn-block">Continuar al diagnóstico →</button>
-    </form>
-  </div>
   <div id="quiz" class="block">
-    <div style="background:rgba(179,216,0,.08);border:1px solid rgba(179,216,0,.25);border-radius:10px;padding:.6rem 1rem;margin-bottom:1rem;font-size:.85rem;color:var(--navy)">Paso 2 de 2 · Diagnóstico</div>
     <div class="ck-prog"><div class="ck-fill" id="fill" style="width:0%"></div></div>
     <div class="ck-label" id="qlabel">Pregunta 1 de 20</div>
     <span class="ck-pilar-badge" id="qbadge"></span>
@@ -357,7 +319,7 @@ footer{background:var(--ink);color:#8b93ad;padding:2.4rem 0;border-top:1px solid
   </div>
   <div id="result" class="block" style="text-align:center;padding:.5rem 0 2rem">
     <div style="background:rgba(179,216,0,.1);border:1px solid rgba(179,216,0,.3);border-radius:14px;padding:1rem 1.2rem;margin-bottom:1.5rem;font-size:.94rem;color:var(--navy)">
-      ⭐ <strong>Check-Up Premium completado.</strong> Recibirás tu reporte ejecutivo detallado por WhatsApp.
+      ⭐ <strong>Check-Up Premium completado.</strong> Recibirás tu reporte ejecutivo detallado por WhatsApp o correo.
     </div>
     <p class="eyebrow" style="margin-bottom:.4rem">Tu Salud Empresarial</p>
     <div class="res-score" id="rscore">—</div>
@@ -365,12 +327,38 @@ footer{background:var(--ink);color:#8b93ad;padding:2.4rem 0;border-top:1px solid
     <div class="res-msg" id="rmsg"></div>
     <div class="pilar-bars" id="rbars"></div>
     <div class="res-form">
-      <p style="font-weight:700;font-size:1.05rem;margin-bottom:.3rem">Reunión prioritaria con el despacho correcto.</p>
-      <p style="color:var(--slate);font-size:.9rem;margin-bottom:1rem">Gratis · sin compromiso de contratación · decides tú.</p>
+      <p style="font-weight:700;font-size:1.05rem;margin-bottom:.3rem">Genera tu reporte ejecutivo y recíbelo por WhatsApp o correo.</p>
+      <p style="color:var(--slate);font-size:.9rem;margin-bottom:1rem">Con estos datos afinamos tu reporte y tu reunión prioritaria. Gratis · sin compromiso · decides tú.</p>
       <form id="rForm" novalidate>
-        <input class="pm-field" type="text" name="nombre" placeholder="Tu nombre" required>
-        <input class="pm-field" type="tel" name="whatsapp" placeholder="WhatsApp (10 dígitos)" required inputmode="numeric">
-        <button type="submit" class="btn btn-primary btn-block" data-cta="premium-result">Agendar mi reunión prioritaria · Gratis</button>
+        <input class="pm-field" type="text" name="nombre" placeholder="Tu nombre" required autocomplete="name" autocapitalize="words">
+        <input class="pm-field" type="tel" name="whatsapp" placeholder="WhatsApp (10 dígitos)" required inputmode="numeric" autocomplete="tel">
+        <input class="pm-field" type="email" name="email" placeholder="Correo (opcional, para enviarte tu reporte)" autocomplete="email" inputmode="email">
+        <select class="pm-field" name="giro" required>
+          <option value="" disabled selected>Giro o industria</option>
+          <option>Construcción</option><option>Hospitality (hotel/restaurante)</option>
+          <option>Clínica o consultorio</option><option>E-commerce</option>
+          <option>Tech / software / startup</option><option>Manufactura</option>
+          <option>Comercio / retail</option><option>Servicios profesionales</option>
+          <option>Real estate / inmobiliaria</option><option>Otro</option>
+        </select>
+        <select class="pm-field" name="facturacion" required>
+          <option value="" disabled selected>Facturación anual aproximada</option>
+          <option>Menos de $1M MXN</option><option>$1M–$5M MXN</option>
+          <option>$5M–$20M MXN</option><option>$20M–$100M MXN</option>
+          <option>Más de $100M MXN</option>
+        </select>
+        <select class="pm-field" name="empleados" required>
+          <option value="" disabled selected>Número de empleados</option>
+          <option>Solo yo (PFAE)</option><option>1–5</option>
+          <option>6–20</option><option>21–100</option><option>Más de 100</option>
+        </select>
+        <select class="pm-field" name="ciudad" required autocomplete="address-level2">
+          <option value="" disabled selected>Ciudad / plaza</option>
+          <option>Ciudad de México</option><option>Estado de México</option>
+          <option>Yucatán</option><option>Cancún</option><option>Otra</option>
+        </select>
+        <textarea class="pm-field" name="preocupacion" placeholder="¿Cuál es tu mayor preocupación hoy? (opcional)" rows="3" style="resize:vertical"></textarea>
+        <button type="submit" class="btn btn-primary btn-block" data-cta="premium-result">Recibir mi reporte ejecutivo · Gratis</button>
       </form>
       <div id="rOk" style="display:none;color:var(--lima-deep);font-weight:700;padding:.8rem">✓ ¡Perfecto! Recibirás tu reporte y te confirmaremos la reunión por WhatsApp.</div>
       <p style="font-size:.74rem;color:var(--slate);margin-top:.7rem">Tu Score es orientativo. El despacho aliado hace el diagnóstico formal. Datos tratados conforme a la LFPDPPP.</p>
@@ -414,12 +402,7 @@ var LEVELS=["Riesgo alto","Fundamentos básicos","En orden, con focos","Sólido"
 var LEVEL_COLORS=["#ef4444","#f97316","#eab308","#22c55e","#16a34a"];
 var MSGS=["Tu empresa tiene riesgos activos en varios pilares. Conviene atenderlos pronto.","Tienes bases importantes por reforzar. Te conectamos con el especialista adecuado.","Vas por buen camino, con focos puntuales que conviene cerrar.","Tu empresa está sólida. Quedan optimizaciones valiosas.","Excelente salud empresarial. Te conectamos con despachos de alto nivel."];
 var cur=0,answers=[];
-function startPm(){document.getElementById("intro").classList.add("block");document.getElementById("ctx-form").classList.remove("block");}
-document.getElementById("ctxForm").addEventListener("submit",function(e){
-  e.preventDefault();if(!this.checkValidity()){this.reportValidity();return;}
-  ctxData=Object.fromEntries(new FormData(this).entries());
-  document.getElementById("ctx-form").classList.add("block");document.getElementById("quiz").classList.remove("block");renderQ();
-});
+function startPm(){document.getElementById("intro").classList.add("block");document.getElementById("quiz").classList.remove("block");renderQ();}
 function renderQ(){
   var q=QS[cur];
   document.getElementById("fill").style.width=(cur/QS.length*100)+"%";

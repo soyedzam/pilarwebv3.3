@@ -328,17 +328,18 @@ footer{background:var(--ink);color:#8b93ad;padding:2.4rem 0;border-top:1px solid
     <div class="res-msg" id="rmsg"></div>
     <div class="pilar-bars" id="rbars"></div>
     <div class="res-form">
-      <p style="font-weight:700;font-size:1.05rem;margin-bottom:.3rem">Agenda tu reunión calificada con el despacho correcto.</p>
+      <p style="font-weight:700;font-size:1.05rem;margin-bottom:.3rem">Recibe tu diagnóstico por WhatsApp o correo y agenda tu reunión calificada.</p>
       <p style="color:var(--slate);font-size:.9rem;margin-bottom:1rem">Gratis · sin compromiso de contratación · decides tú.</p>
       <form id="rForm" novalidate>
-        <input class="pm-field" type="text" name="nombre" placeholder="Tu nombre" required>
-        <input class="pm-field" type="tel" name="whatsapp" placeholder="WhatsApp (10 dígitos)" required inputmode="numeric">
-        <select class="pm-field" name="ciudad" required>
+        <input class="pm-field" type="text" name="nombre" placeholder="Tu nombre" required autocomplete="name" autocapitalize="words">
+        <input class="pm-field" type="tel" name="whatsapp" placeholder="WhatsApp (10 dígitos)" required inputmode="numeric" autocomplete="tel">
+        <input class="pm-field" type="email" name="email" placeholder="Correo (opcional, para enviarte tu diagnóstico)" autocomplete="email" inputmode="email">
+        <select class="pm-field" name="ciudad" required autocomplete="address-level2">
           <option value="" disabled selected>Tu ciudad</option>
           <option>Ciudad de México</option><option>Estado de México</option>
           <option>Yucatán</option><option>Cancún</option><option>Otra</option>
         </select>
-        <button type="submit" class="btn btn-primary btn-block" data-cta="result-form">Agendar mi reunión calificada · Gratis</button>
+        <button type="submit" class="btn btn-primary btn-block" data-cta="result-form">Recibir mi diagnóstico · Gratis</button>
       </form>
       <div id="rOk" style="display:none;color:var(--lima-deep);font-weight:700;padding:.8rem;text-align:center">✓ ¡Recibimos tu diagnóstico! Te contactaremos muy pronto.</div>
       <p style="font-size:.74rem;color:var(--slate);margin-top:.7rem">Tu Score es orientativo y se basa en tus respuestas. El despacho aliado hace el diagnóstico formal de tu caso. Tus datos se tratan conforme a la LFPDPPP.</p>

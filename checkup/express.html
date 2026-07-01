@@ -331,11 +331,12 @@ footer{background:var(--ink);color:#8b93ad;padding:2.4rem 0;border-top:1px solid
         <a href="/checkup/completo" class="btn btn-primary" style="margin-top:.8rem">Hacer el Check-Up Completo →</a>
       </div>
       <div class="res-form">
-        <p style="font-weight:700;margin-bottom:.8rem">¿Quieres que te contactemos con el despacho correcto?</p>
+        <p style="font-weight:700;margin-bottom:.8rem">Recíbelo por WhatsApp o correo y te conectamos con el despacho correcto.</p>
         <form id="rForm" novalidate>
-          <input class="pm-field" type="text" name="nombre" placeholder="Tu nombre" required>
-          <input class="pm-field" type="tel" name="whatsapp" placeholder="WhatsApp (10 dígitos)" required inputmode="numeric">
-          <button type="submit" class="btn btn-primary btn-block" data-cta="result-form">Agendar mi reunión calificada · Gratis</button>
+          <input class="pm-field" type="text" name="nombre" placeholder="Tu nombre" required autocomplete="name" autocapitalize="words">
+          <input class="pm-field" type="tel" name="whatsapp" placeholder="WhatsApp (10 dígitos)" required inputmode="numeric" autocomplete="tel">
+          <input class="pm-field" type="email" name="email" placeholder="Correo (opcional, para enviarte tu resultado)" autocomplete="email" inputmode="email">
+          <button type="submit" class="btn btn-primary btn-block" data-cta="result-form">Recibir mi resultado · Gratis</button>
         </form>
         <div id="rOk" style="display:none;color:var(--lima-deep);font-weight:700;padding:.8rem;text-align:center">✓ ¡Listo! Te contactaremos muy pronto.</div>
         <p style="font-size:.75rem;color:var(--slate);margin-top:.6rem;text-align:center">Tu Score es orientativo. El despacho aliado hace el diagnóstico formal de tu caso.</p>
